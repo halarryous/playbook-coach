@@ -275,6 +275,7 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
 <div class="layout">
 <nav class="side" aria-label="Playbook sections">
   <div class="nav-group"><h2>Portfolio</h2>
+    <a class="nav-link" href="#start">Start here</a>
     <a class="nav-link" href="#home">Portfolio</a>
     <a class="nav-link" href="#charts">Charts</a>
     <a class="nav-link" href="#bykim">By measure</a>
@@ -394,6 +395,15 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
   <div class="note warn"><strong class="t">Drafts</strong><p>These notes were written from the SY26-27 guidance and the Implementation Guide, not from field experience. Edit them in the <code>COACH</code> block at the top of the script, or send corrections and they will be folded in.</p></div>
   <div class="chips no-print" id="co-m"></div>
   <div id="co-out"></div>
+</section>
+
+<!-- ================= START HERE ================= -->
+<section class="section" id="start" data-title="Start here">
+  <h1>Start here: your first two weeks as a PPC</h1>
+  <p class="lede">A reading and doing order for this playbook. Each step links to the page it uses. Tick steps off as you go; the checks are saved in this browser.</p>
+  <div class="note warn"><strong class="t">What this playbook is, and is not</strong><p>It is a working guide written by a PPC, built from the SY26-27 KIMs guidance, the NYSED approval and WBL manuals, NYCPS academic policy and the STARS Program Manager guide. It is not an Office publication. Pages marked as drafts (coaching notes, guided questions) have not been reviewed by leadership. When this playbook and the KIMs guidance or your director disagree, the guidance and your director win, and the Sources page tells you which document to open.</p></div>
+  <div id="ob-out"></div>
+  <p class="small">Progress: <span id="ob-prog"></span> <button class="btn" type="button" id="ob-reset" style="margin-left:8px">Clear</button></p>
 </section>
 
 <!-- ================= GUIDED QUESTIONS ================= -->
@@ -989,7 +999,7 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
     <li><strong>New sections:</strong> data systems, advising, early college and credentials, personal finance, amendments, employability profile, articulation, endorsement records.</li>
     <li><strong>November 26 update:</strong> Templates and links page built from the hyperlinks in the KIMs workbook, with link chips on each KIM card; year-at-a-glance print page; past-milestone measures that are not marked done now surface on the home page; contact emails where the workbook had them; local values (CFM code, naming convention, internal dates, feedback address) moved to one settings block at the top of the script so they can be changed in one place. Later the same day: multiple programs per school, a progress file you can save and load on another computer or share, and a dashboard importer that fills the tracker from a pasted or uploaded KIM export after a preview. Then: the importer reads the KIM dashboard workbook directly (every program sheet, the latest refresh, and the history of earlier refreshes), keeps the percentage and date on each KIM card, and reads the Office data tracker by school.</li>
   </ul>
-  <h2 class="h">PPC edition</h2><ul class="clean prose"><li><strong>December 1:</strong> Charts page added: a heat grid of schools by measure (or programs, or submission measures only), the current milestone as bars, reapproval load by year, a distribution chart on By measure, and trend sparklines on school pages; the Office Master dashboard workbook (one program-level view per pull) is now the primary data source and loads every program and every pull in one upload, with a since-the-previous-pull list of what moved. A Guided questions page carries a five-move arc for any visit and a question set per milestone and per measure; pick a school and it puts that school’s open measures first and remembers which questions you have asked. Measures with a bar below 100% in their title (B17, B19, C20 to C22, C24, D29, D30, E46) now count as met at that bar. The Data systems reference gained a STARS Program Manager section from the October 2022 application guide, and the A3, A5, B15 and B16 coaching notes and questions were rewritten around its enrollment rules and custom reports. Colors were checked for colorblind separation; every cell carries its value on hover and the tables hold the same data.</li></ul><h2 class="h">Still to confirm locally</h2>
+  <h2 class="h">PPC edition</h2><ul class="clean prose"><li><strong>December 1:</strong> Charts page added: a heat grid of schools by measure (or programs, or submission measures only), the current milestone as bars, reapproval load by year, a distribution chart on By measure, and trend sparklines on school pages; the Office Master dashboard workbook (one program-level view per pull) is now the primary data source and loads every program and every pull in one upload, with a since-the-previous-pull list of what moved. A Guided questions page carries a five-move arc for any visit and a question set per milestone and per measure; pick a school and it puts that school’s open measures first and remembers which questions you have asked. Measures with a bar below 100% in their title (B17, B19, C20 to C22, C24, D29, D30, E46) now count as met at that bar. The Data systems reference gained a STARS Program Manager section from the October 2022 application guide, and the A3, A5, B15 and B16 coaching notes and questions were rewritten around its enrollment rules and custom reports. A Start here page lays out a two-week onboarding path for a new PPC, with saved checkboxes. Colors were checked for colorblind separation; every cell carries its value on hover and the tables hold the same data.</li></ul><h2 class="h">Still to confirm locally</h2>
   <ul class="clean prose">
     <li>The NYCPS internal re-approval dates for each expiration year.</li>
     <li>The CFM SCED code (22152 in the NYSED guide, 72211 in current NYCPS guidance).</li>
@@ -2047,6 +2057,31 @@ const GUIDE_Q={
 };
 GUIDE_Q.E41=['Which 11th and 12th graders completed fall or spring ECC, and is each documented in STARS?','Has the college partner confirmed completions for the spring?','Who closes out ECC records before the June pull?'];
 
+/* Onboarding path for a new PPC. */
+const ONBOARD=[
+  {t:'Day 1: the shape of the work',items:[
+    ['How it fits together','#howitfits','Perkins, NYSED approval, the KIMs and the dashboard, and where a PPC sits among them.'],
+    ['Data systems, including the STARS Program Manager rules','#systems','STARS, CPP, SharePoint and the advising tool: which measure reads which system. A3 depends on STARS enrollment and everything else depends on A3.'],
+    ['The components of an approved program','#components','What a NYSED-approved program must have: curriculum, WBL, assessment, faculty, articulation, advising.'],
+    ['The approval timeline','#timeline','The reapproval cycle and the internal and NYSED dates your schools work against.'],
+    ['Take the onboarding check','#quiz','Fifteen questions. Wrong answers link back to the section to reread.']]},
+  {t:'Day 2 and 3: your portfolio',items:[
+    ['Get the Office master dashboard workbook','#data','Ask your director or the data lead for the current SY26-27 CTE KIMs OSP dashboard workbook. Load it on the Load data page and pick your own name from the PPC list.'],
+    ['Add the SharePoint data tracker if you have it','#data','Optional. It adds review ratings and KIM-met dates for the six submission measures.'],
+    ['Read the Portfolio page','#home','Stat tiles, submission bars and the "Needs you first" list. This is your weekly starting point.'],
+    ['Read the Charts page','#charts','The heat grid shows every school on every measure. Learn to read the bands before you draw conclusions; a 0% in December on an April measure is not a problem.']]},
+  {t:'Week 1: know every school',items:[
+    ['Open every school page once','#schools','Programs, approval and expiration dates, the dashboard grid with trends, and a notes field. Write one line per school: what you noticed.'],
+    ['Work the next milestone on By measure','#bykim','Pick the next milestone and go measure by measure. The ranking shows which schools are furthest behind on each.'],
+    ['Check the reapproval pipeline','#pipeline','Programs expiring this year and next are your deadlines, not the school\u2019s alone. Set a stage for each.'],
+    ['Read the coaching notes for Milestone A and B','#coaching','Why a measure reads low, what to ask, what usually fixes it. These are drafts; correct them as you learn.']]},
+  {t:'Week 2: first conversations',items:[
+    ['Prepare a visit with Guided questions','#guide','Pick the school, let it order the open measures, print the set. Bring the arc of a visit even if you skip the measure questions.'],
+    ['Record commitments on the school page','#schools','Notes and next step are saved per school. The next pull tells you whether the commitment held.'],
+    ['Export your progress','#data','Load data, step 3. Keep the export file somewhere safe; this browser is the only place your notes live.'],
+    ['Read the Sources page','#sources','Every requirement traces to a document. When a school pushes back, this is where you find the citation.']]}
+];
+
 (function(){
 'use strict';
 const {esc,$,$$,d,days,fmt,fmtShort,pct,kimId,valToStatus,parseSchoolWorkbook,show,confirmInline,asOfDate}=PB;
@@ -2267,6 +2302,15 @@ function coRender(){
 document.addEventListener('click',e=>{const m=e.target.closest('[data-com]');if(m){co.m=m.dataset.com;coRender();}});
 
 
+/* ---------- start here ---------- */
+function obRender(){
+  PS.onb=PS.onb||{};let n=0,t=0;
+  $('#ob-out').innerHTML=ONBOARD.map((g,gi)=>`<div class="panel"><h3 style="margin-top:0">${esc(g.t)}</h3><ul class="clean gql">${g.items.map((it,i)=>{const key=gi+'-'+i;const on=!!PS.onb[key];t++;if(on)n++;return `<li class="gq${on?' done':''}"><label><input type="checkbox" data-ob="${key}" ${on?'checked':''}> <span><a href="${it[1]}">${esc(it[0])}</a><br><span class="small">${esc(it[2])}</span></span></label></li>`;}).join('')}</ul></div>`).join('');
+  $('#ob-prog').textContent=`${n} of ${t} steps`;
+}
+document.addEventListener('change',e=>{if(e.target.dataset.ob!==undefined){PS.onb=PS.onb||{};if(e.target.checked)PS.onb[e.target.dataset.ob]=1;else delete PS.onb[e.target.dataset.ob];saveP();e.target.closest('li').classList.toggle('done',e.target.checked);obRender();}});
+document.addEventListener('click',e=>{if(e.target.id==='ob-reset'){PS.onb={};saveP();obRender();}});
+
 /* ---------- guided questions ---------- */
 const gd={m:'A',dbn:'',view:'open'};
 function gdSchoolVal(s,id){if(!s)return null;const vs=Object.values(s.programs).map(p=>progVal(p,id)).filter(v=>v!==null);return vs.length?Math.min(...vs):null;}
@@ -2372,7 +2416,7 @@ function bkDist(rows,isSub){
 function spark(hist){if(!hist||hist.length<2)return '';const h=[...hist].reverse();const w=70,hh=18;const pts=h.map((x,i)=>`${(i/(h.length-1))*w},${hh-Math.max(0,Math.min(1,+x[1]))*(hh-2)-1}`).join(' ');return `<svg class="spark" width="${w}" height="${hh}" viewBox="0 0 ${w} ${hh}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${C.line}" stroke-width="2"/><circle cx="${w}" cy="${hh-Math.max(0,Math.min(1,+h[h.length-1][1]))*(hh-2)-1}" r="3" fill="${C.line}"/></svg>`;}
 
 /* ---------- all ---------- */
-function renderAll(){renderHome();bkRender();renderSchools();renderPipeline();coRender();gdRender();renderCharts();}
+function renderAll(){renderHome();bkRender();renderSchools();renderPipeline();coRender();gdRender();obRender();renderCharts();}
 renderAll();
 // add coaching notes and schools to search
 KIMS.forEach(k=>{const c=COACH[k.id];if(c)PB.IDX.push({id:'coaching',k:k.id,title:'Coaching: '+k.id,t:k.id+' '+label(k.id)+' '+c.why.join(' ')+' '+c.ask+' '+c.fix});});
