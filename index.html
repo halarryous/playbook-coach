@@ -309,6 +309,7 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
     <a class="nav-link" href="#external">External review</a>
     <a class="nav-link" href="#timeline">Approval timeline</a>
     <a class="nav-link" href="#application">Application checklist</a>
+    <a class="nav-link" href="#readiness">Readiness check</a>
     <a class="nav-link" href="#amendments">Amendments</a>
   </div>
   <div class="nav-group"><h2>Reference</h2>
@@ -402,7 +403,13 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
   <h1>Start here: your first two weeks as a PPC</h1>
   <p class="lede">A reading and doing order for this playbook. Each step links to the page it uses. Tick steps off as you go; the checks are saved in this browser.</p>
   <div class="note warn"><strong class="t">What this playbook is, and is not</strong><p>It is a working guide written by a PPC, built from the SY26-27 KIMs guidance, the NYSED approval and WBL manuals, NYCPS academic policy and the STARS Program Manager guide. It is not an Office publication. Pages marked as drafts (coaching notes, guided questions) have not been reviewed by leadership. When this playbook and the KIMs guidance or your director disagree, the guidance and your director win, and the Sources page tells you which document to open.</p></div>
+  <h2 class="h">Reading order for this playbook</h2>
   <div id="ob-out"></div>
+  <h2 class="h">The Office 30-60-90 day plan, mapped to this playbook</h2>
+  <p class="small">The items below follow the Office’s onboarding plan for a new PPC. Each one says where it lives: <span class="pill go">playbook</span> a page here, <span class="pill amber">Office</span> a document or form this playbook does not hold, <span class="pill" style="background:#C9D6EE">meeting</span> a conversation with a named colleague. Dates are the ones written in the plan.</p>
+  <div id="ob-plan"></div>
+  <h3>Who to ask, from the plan</h3>
+  <div class="tbl-wrap"><table id="ob-who"></table></div>
   <p class="small">Progress: <span id="ob-prog"></span> <button class="btn" type="button" id="ob-reset" style="margin-left:8px">Clear</button></p>
 </section>
 
@@ -510,6 +517,8 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
     <li><strong>Enrollment persists.</strong> Once enrolled, a student stays enrolled across terms and years until they are discharged from the school (automatic) or removed by the school with a reason code. Nobody has to re-enroll students each term, but nobody is enrolling new 9th graders either unless someone does it.</li>
     <li><strong>The latest sequence wins.</strong> When a program has more than one approved sequence, new students go in the newest one. Lock the old sequence so no one enrolls into it by mistake; students already in it can finish there.</li>
     <li><strong>Progress only counts in the sequence.</strong> Credits toward B15, B16, E38 and E39 are counted from courses that are in the approved sequence the student is enrolled in. Credits from a different sequence or a course outside the sequence do not count.</li>
+    <li><strong>Inactive sequences are zeroed out, not kept.</strong> Beginning in SY26-27, schools must remove enrollment from any inactive sequence after equalization. Prior-year enrollment for audits is held in the Office’s own reporting (RPSG enrollment reports and SIRS submissions to NYSED), and STARS keeps a record of every enrollment and unenrollment, so removing students from a closed program does not put past records at risk.</li>
+    <li><strong>Dedicated sites are measured on the whole building.</strong> At a CTE-dedicated school, A3 counts every enrolled student, so the number shows how many students are in any CTE program at all. A low A3 at a dedicated site is a programming and funding question for Office leadership, not a STARS clean-up for the school.</li>
     <li><strong>Course codes.</strong> Courses in a CTE sequence carry a T in the sixth position of the course code, unless academic policy requires X, U or C (AP, university, college credit). Codes should not change during the life of the sequence.</li>
   </ul>
   <h3>Reports and bulk tools the STARS programmer should know</h3>
@@ -861,6 +870,15 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
   <h2 class="h">Program data NYSED expects at re-approval</h2>
   <p class="prose">Numbers of students who completed the coursework, attempted all three TA parts, passed each part, and received the endorsement, each broken out by total cohort, students with IEPs, and students with 504 plans, plus participation by type of WBL. Initial applications give projected enrollment broken out the same way.</p>
   <p class="src">Sources: NYSED Implementation Guide, Application and Program Data; NYSED 2026 re-approval and initial applications.</p>
+</section><section class="section" id="readiness" data-title="Readiness check">
+  <h1>Re-approval readiness check</h1>
+  <p class="lede">Rate each component honestly. The check saves in this browser and lists what still needs work.</p>
+  <div class="panel no-print">
+    <div class="row" style="justify-content:space-between"><strong id="rd-score">Not started</strong><button class="btn ghost" id="rd-reset" type="button">Start over</button></div>
+    <div class="meter"><div id="rd-meter"></div></div>
+    <div id="rd-list"></div>
+  </div>
+  <div id="rd-gaps"></div>
 </section><section class="section" id="amendments" data-title="Amendments">
   <h1>Amendments</h1>
   <p class="lede">Any change to an approved component needs an amendment approved <em>before</em> the change happens.</p>
@@ -999,7 +1017,7 @@ footer.foot{border-top:1px solid var(--hair);margin-top:60px;padding-top:18px;fo
     <li><strong>New sections:</strong> data systems, advising, early college and credentials, personal finance, amendments, employability profile, articulation, endorsement records.</li>
     <li><strong>November 26 update:</strong> Templates and links page built from the hyperlinks in the KIMs workbook, with link chips on each KIM card; year-at-a-glance print page; past-milestone measures that are not marked done now surface on the home page; contact emails where the workbook had them; local values (CFM code, naming convention, internal dates, feedback address) moved to one settings block at the top of the script so they can be changed in one place. Later the same day: multiple programs per school, a progress file you can save and load on another computer or share, and a dashboard importer that fills the tracker from a pasted or uploaded KIM export after a preview. Then: the importer reads the KIM dashboard workbook directly (every program sheet, the latest refresh, and the history of earlier refreshes), keeps the percentage and date on each KIM card, and reads the Office data tracker by school.</li>
   </ul>
-  <h2 class="h">PPC edition</h2><ul class="clean prose"><li><strong>December 1:</strong> Charts page added: a heat grid of schools by measure (or programs, or submission measures only), the current milestone as bars, reapproval load by year, a distribution chart on By measure, and trend sparklines on school pages; the Office Master dashboard workbook (one program-level view per pull) is now the primary data source and loads every program and every pull in one upload, with a since-the-previous-pull list of what moved. A Guided questions page carries a five-move arc for any visit and a question set per milestone and per measure; pick a school and it puts that school’s open measures first and remembers which questions you have asked. Measures with a bar below 100% in their title (B17, B19, C20 to C22, C24, D29, D30, E46) now count as met at that bar. The Data systems reference gained a STARS Program Manager section from the October 2022 application guide, and the A3, A5, B15 and B16 coaching notes and questions were rewritten around its enrollment rules and custom reports. A Start here page lays out a two-week onboarding path for a new PPC, with saved checkboxes. Colors were checked for colorblind separation; every cell carries its value on hover and the tables hold the same data.</li></ul><h2 class="h">Still to confirm locally</h2>
+  <h2 class="h">PPC edition</h2><ul class="clean prose"><li><strong>December 1:</strong> Charts page added: a heat grid of schools by measure (or programs, or submission measures only), the current milestone as bars, reapproval load by year, a distribution chart on By measure, and trend sparklines on school pages; the Office Master dashboard workbook (one program-level view per pull) is now the primary data source and loads every program and every pull in one upload, with a since-the-previous-pull list of what moved. A Guided questions page carries a five-move arc for any visit and a question set per milestone and per measure; pick a school and it puts that school’s open measures first and remembers which questions you have asked. Measures with a bar below 100% in their title (B17, B19, C20 to C22, C24, D29, D30, E46) now count as met at that bar. The Data systems reference gained a STARS Program Manager section from the October 2022 application guide, and the A3, A5, B15 and B16 coaching notes and questions were rewritten around its enrollment rules and custom reports. A Start here page lays out a two-week onboarding path for a new PPC, with saved checkboxes, and maps the Office 30-60-90 day onboarding plan item by item to the page that covers it, marking what lives in an Office document or a meeting instead. The A3 coaching note, guided questions and STARS reference now distinguish CTE-dedicated sites, where A3 counts the whole building, and state that inactive sequences are zeroed out rather than re-enrolled. Colors were checked for colorblind separation; every cell carries its value on hover and the tables hold the same data.</li></ul><h2 class="h">Still to confirm locally</h2>
   <ul class="clean prose">
     <li>The NYCPS internal re-approval dates for each expiration year.</li>
     <li>The CFM SCED code (22152 in the NYSED guide, 72211 in current NYCPS guidance).</li>
@@ -1931,7 +1949,7 @@ if(!S.role&&!S.seenRole&&has('role-modal')){S.seenRole=1;save();buildRoleModal()
 const COACH={
   A1:{why:['Crosswalks exist on the school drive but were never moved to the program’s SharePoint folder.','Only some courses in the sequence have a crosswalk; the KIM needs every course, including CFM if embedded.','An older template was used, so the academic standards column does not match what NYSED now accepts.'],ask:'Which folder are your crosswalks in right now, and can you show me one per course in the approved sequence?',fix:'Walk the coordinator through the SY26-27 template for one course, then have them upload the set. Confirm the same changes were made in CPP.'},
   A2:{why:['New teachers or a new WBL coordinator were never added to the CPP Contacts tab.','Expiration dates were entered once and never updated, so a renewed certificate still reads as expired.','The certification entered does not match the pathway the teacher is assigned to.'],ask:'Who teaches each course in the sequence this year, and when did their certifications last change?',fix:'Open CPP Contacts together, add or update each person, and check TEACH for the current certificate. A faculty change also needs an amendment.'},
-  A3:{why:['New students were never enrolled in the Program Manager; enrollment persists, so last year’s cohort shows but this year’s 9th or 10th graders do not.','Students sit in an older sequence that was never locked, or were moved to a new sequence without being enrolled in it.','Students who switched programs are still in the old sequence, since a student can only hold one program at a time.','The programmer is enrolling one OSIS at a time and ran out of time.'],ask:'Can your STARS programmer pull PM.14 so we can see enrollment by sequence ID against the roster, and when were students last enrolled in bulk?',fix:'Reconcile PM.14 against the course rosters. Build a Student-type group (3.13 converts an existing one) and enroll with PM.08; clear an old sequence with PM.10 and lock it. Every student measure depends on this one, so it comes first in any visit.'},
+  A3:{why:['At a CTE-dedicated site, A3 counts every student in the building. A low number there means students are enrolled in non-CTE or FRNYC pathways, which is a programming and leadership question, not a data task for the school.','New students were never enrolled in the Program Manager; enrollment persists, so last year’s cohort shows but this year’s 9th or 10th graders do not.','Students sit in an older sequence that was never locked, or were moved to a new sequence without being enrolled in it.','Students who switched programs are still in the old sequence, since a student can only hold one program at a time.','The programmer is enrolling one OSIS at a time and ran out of time.'],ask:'Is this a CTE-dedicated site or not? Then: can your STARS programmer pull PM.14 so we can see enrollment by sequence ID against the roster, and when were students last enrolled in bulk?',fix:'Reconcile PM.14 against the course rosters. Build a Student-type group (3.13 converts an existing one) and enroll with PM.08; clear an old sequence with PM.10 and lock it. Inactive sequences are zeroed out, not re-enrolled: prior-year enrollment lives in the Office’s RPSG and SIRS reports, not in live STARS. At a dedicated site where the gap is students outside any CTE program, raise it with your director rather than coaching the school on it.'},
   A4:{why:['Students were added to CPP but never finished their own registration, so the status is not Complete.','A3 is incomplete, so the denominator includes students CPP does not know about.'],ask:'Who is your CPP school lead, and when did students last log in to finish their profiles?',fix:'Have the CPP lead run the bulk add, then give students class time to complete registration. Check A3 first.'},
   A5:{why:['The sequence was entered in STARS but never submitted for PPC approval, or was approved in STARS but not carried into CPP.','SCED codes, credits, or hours are missing on one course.'],ask:'Has the sequence been approved in STARS, and does the CPP Course Sequence tab match it course for course?',fix:'Review the CPP Pathways tab together and fill every field; then confirm PAQ approval.'},
   A6:{why:['Lesson plans exist but are not in the Curriculum folder on SharePoint.','Plans were uploaded in a prior year and never refreshed.','The plan shows no visible modification for students with disabilities or multilingual learners.'],ask:'Can you show me one lesson plan per course, and point to where the differentiation is written?',fix:'One or two sentences of modification per plan is enough. Upload to the Curriculum folder.'},
@@ -2009,7 +2027,7 @@ const GUIDE_MS={
 const GUIDE_Q={
   A1:['Which folder holds the crosswalks right now, and is there one for every course in the approved sequence, including CFM if it is embedded?','Which template version were they built on? The academic standards column is what changed.','When the crosswalk changes here, who carries the same change into CPP?'],
   A2:['Who is teaching each course in the sequence this year, and does the CPP Contacts tab match that list?','Have any certifications been renewed since the expiration date was last entered?','Does each teacher’s certification line up with the pathway they are assigned to in CPP?'],
-  A3:['Can your STARS programmer pull PM.14 so we look at enrollment by sequence ID next to the course rosters?','Who enrolls new students in the Program Manager, when in the year does that happen, and is it done one at a time or with a student group?','Is there more than one approved sequence for this program, and is the old one locked?','Are students who switched programs or left the school still sitting in the sequence?'],
+  A3:['Is this a CTE-dedicated site? If so, roughly what share of the building is in a CTE program, and what are the rest in?','Can your STARS programmer pull PM.14 so we look at enrollment by sequence ID next to the course rosters?','Who enrolls new students in the Program Manager, when in the year does that happen, and is it done one at a time or with a student group?','Is there more than one approved sequence for this program, and is the old one locked?','Are students who switched programs or left the school still sitting in the sequence?'],
   A4:['Who at the school is the CPP lead, and when did they last run the account report?','Which fields are most often left incomplete on student accounts, and is that a student step or a staff step?','Are there students in STARS with no CPP account at all, and how are they being reached?'],
   A5:['Does the sequence approved in the Program Manager match what is actually being taught this fall, course by course, and does the CPP sequence match both?','Are SCED codes, preferred grade level, and teachers filled in for every course in CPP, including CFM?','Has the PAQ team approved it, and if not, what did they send back?','If courses changed since approval, was the Change Form submitted before anything was edited in STARS?'],
   A6:['Which lesson plans were chosen, and do they show remediation, differentiation, and accommodations clearly enough that a reviewer would see them without explanation?','Is there one per course in the sequence, or only for the courses one teacher owns?','Are they in the program’s SharePoint folder with the agreed file name?'],
@@ -2057,29 +2075,73 @@ const GUIDE_Q={
 };
 GUIDE_Q.E41=['Which 11th and 12th graders completed fall or spring ECC, and is each documented in STARS?','Has the college partner confirmed completions for the spring?','Who closes out ECC records before the June pull?'];
 
-/* Onboarding path for a new PPC. */
+/* Onboarding. ONBOARD is the reading order for the playbook itself. PLAN90 mirrors the Office's
+   30-60-90 day onboarding plan for a new PPC and says where each item lives: in this playbook (pb),
+   an Office document the playbook does not hold (office), or a meeting with a named person (meet). */
 const ONBOARD=[
-  {t:'Day 1: the shape of the work',items:[
+  {t:'Reading order, days 1 to 3',items:[
     ['How it fits together','#howitfits','Perkins, NYSED approval, the KIMs and the dashboard, and where a PPC sits among them.'],
     ['Data systems, including the STARS Program Manager rules','#systems','STARS, CPP, SharePoint and the advising tool: which measure reads which system. A3 depends on STARS enrollment and everything else depends on A3.'],
     ['The components of an approved program','#components','What a NYSED-approved program must have: curriculum, WBL, assessment, faculty, articulation, advising.'],
     ['The approval timeline','#timeline','The reapproval cycle and the internal and NYSED dates your schools work against.'],
     ['Take the onboarding check','#quiz','Fifteen questions. Wrong answers link back to the section to reread.']]},
-  {t:'Day 2 and 3: your portfolio',items:[
-    ['Get the Office master dashboard workbook','#data','Ask your director or the data lead for the current SY26-27 CTE KIMs OSP dashboard workbook. Load it on the Load data page and pick your own name from the PPC list.'],
-    ['Add the SharePoint data tracker if you have it','#data','Optional. It adds review ratings and KIM-met dates for the six submission measures.'],
-    ['Read the Portfolio page','#home','Stat tiles, submission bars and the "Needs you first" list. This is your weekly starting point.'],
-    ['Read the Charts page','#charts','The heat grid shows every school on every measure. Learn to read the bands before you draw conclusions; a 0% in December on an April measure is not a problem.']]},
-  {t:'Week 1: know every school',items:[
-    ['Open every school page once','#schools','Programs, approval and expiration dates, the dashboard grid with trends, and a notes field. Write one line per school: what you noticed.'],
-    ['Work the next milestone on By measure','#bykim','Pick the next milestone and go measure by measure. The ranking shows which schools are furthest behind on each.'],
-    ['Check the reapproval pipeline','#pipeline','Programs expiring this year and next are your deadlines, not the school\u2019s alone. Set a stage for each.'],
-    ['Read the coaching notes for Milestone A and B','#coaching','Why a measure reads low, what to ask, what usually fixes it. These are drafts; correct them as you learn.']]},
-  {t:'Week 2: first conversations',items:[
-    ['Prepare a visit with Guided questions','#guide','Pick the school, let it order the open measures, print the set. Bring the arc of a visit even if you skip the measure questions.'],
-    ['Record commitments on the school page','#schools','Notes and next step are saved per school. The next pull tells you whether the commitment held.'],
-    ['Export your progress','#data','Load data, step 3. Keep the export file somewhere safe; this browser is the only place your notes live.'],
-    ['Read the Sources page','#sources','Every requirement traces to a document. When a school pushes back, this is where you find the citation.']]}
+  {t:'Reading order, week one',items:[
+    ['Load the Office master dashboard workbook','#data','Ask Omari or the data lead for the current SY26-27 CTE KIMs OSP dashboard workbook. Load it and pick your own name from the PPC list.'],
+    ['Read the Portfolio and Charts pages','#home','Stat tiles, submission bars, the "Needs you first" list, and the heat grid of every school on every measure.'],
+    ['Open every school page once','#schools','Programs, approval and expiration dates, the dashboard grid with trends, and a notes field. Write one line per school.'],
+    ['Work the next milestone on By measure','#bykim','Pick the next milestone and go measure by measure.'],
+    ['Check the reapproval pipeline','#pipeline','Programs expiring this year and next are your deadlines too.'],
+    ['Read the coaching notes and guided questions','#coaching','Why a measure reads low, what to ask, what usually fixes it. Drafts; correct them as you learn.'],
+    ['Export your progress','#data','Load data, step 3. This browser is the only place your notes live.']]}
+];
+const PLAN90=[
+  {t:'Before the first 30 days: meetings and set-up',d:'',items:[
+    {k:'meet',t:'Intro meetings with Omari and Adam; review CCL How We Work',n:'Office document, not in this playbook.'},
+    {k:'meet',t:'Tanya Navas: Staten Island schools and programs; CPP updates and use',n:'Bring the Data systems page and the CPP section of the Self Study email.',h:'#systems'},
+    {k:'meet',t:'Kendell Samlal: Bronx schools and programs; Self Study checklist; external review and application process',n:'Read Self-study, External review and Application checklist first so the meeting is questions, not a lecture.',h:'#selfstudy'},
+    {k:'meet',t:'45 minutes each with Soteria (CTE AID), Larry (CTE Playbook), Stephany (Communications Plan)',n:'The Playbook session is a walk-through of this file with your portfolio loaded.',h:'#start'},
+    {k:'meet',t:'Career and College Advising (Nindja and Brandon); School Engagement (Sharon, Ramy, Evelyn); FRNYC, CRMYA and Computer Science Education contacts',n:'The advising measures (A7, A8, B13, B14, C20 to C22) are theirs as much as yours.',h:'#advising'},
+    {k:'meet',t:'45 minutes with Omari to review the CTE KIMs',n:'Year at a glance and By measure are the pages to have open.',h:'#glance'},
+    {k:'office',t:'Request CPP access; complete the STARS access form',n:'Office forms. Until CPP access arrives, the school-facing side is described under Data systems.',h:'#systems'},
+    {k:'office',t:'PAQ Calendar: deadlines, PD, Office Hours and meetings',n:'Office document. The KIM milestone dates are on Year at a glance; the internal PAQ dates are not in this playbook yet.',h:'#glance'}]},
+  {t:'By day 30 (February 5, 2027)',d:'Goals and key milestones as written in the plan',items:[
+    {k:'office',t:'Read the CTE Quality Continuum and the PAQ Checklist',n:'Office documents, not in this playbook. The Readiness check and Application checklist pages cover the same ground from the NYSED side.',h:'#readiness'},
+    {k:'pb',t:'Read the NYSED Reapproval and Initial Applications, Parts 1 and 2',n:'Application checklist, with the NYSED guide linked on Templates and links.',h:'#application'},
+    {k:'pb',t:'Read the NYC Self Study Report process',n:'Self-study: what goes in CPP, the annual Self Evaluation, and the July 5 upload (KIM E32).',h:'#selfstudy'},
+    {k:'pb',t:'Review the updated Employability Profile',n:'Employability profile page. The Office template itself lives in SharePoint.',h:'#ep'},
+    {k:'pb',t:'Review the CTE KIMs',n:'Year at a glance, By measure, and the coaching notes for all 48.',h:'#glance'},
+    {k:'pb',t:'Review the STARS CTE Program Manager',n:'Data systems, STARS Program Manager section: enrollment rules, custom reports, and how a sequence changes.',h:'#systems'},
+    {k:'pb',t:'Review the Career Pathways Portal (school-facing side)',n:'Data systems and the Self-study page list every tab the Self Study Report reads.',h:'#systems'},
+    {k:'pb',t:'Review the coaching questions',n:'Guided questions: the arc of a visit and a question set per measure.',h:'#guide'},
+    {k:'pb',t:'Review the CFM crosswalk form and the SCED code worksheet',n:'Personal finance and CFM, and the SCED lookup under Curriculum and crosswalks. The Office forms themselves are in SharePoint.',h:'#cfm'},
+    {k:'pb',t:'Review the NYSED CTE amendment and addendum forms',n:'Amendments page explains when each is needed; the forms are on the NYSED site.',h:'#amendments'},
+    {k:'pb',t:'Review the NY teacher certification lookup',n:'Faculty and certification: what each program needs and how to check it.',h:'#faculty'},
+    {k:'office',t:'Review the PAQ Inventory and Snapshot',n:'Office document. The Reapproval pipeline page shows expirations from the dashboard workbook, which is the same information for your schools.',h:'#pipeline'},
+    {k:'office',t:'CLNA; FRNYC/CTE application; CTE AID',n:'Office documents. CLNA is the Perkins needs assessment (Chrisann). FRNYC and CTE AID are not covered in this playbook.'},
+    {k:'office',t:'Milestone: send an introduction to all Bronx and Staten Island CTE schools',n:'Stephany\u2019s Communications Plan. The Contacts page has the team addresses.',h:'#contacts'},
+    {k:'pb',t:'Milestone: review the Inventory, Snapshot and Self Study Reports for expiring programs and identify external review consultant roles',n:'Reapproval pipeline lists the expiring programs; External review explains who can and cannot serve.',h:'#external'},
+    {k:'office',t:'Milestone: obtain CPP and STARS access; review the PAQ calendar and choose PDs, Office Hours and meetings',n:'Office forms and calendar.'}]},
+  {t:'By day 60 (March 5, 2027)',d:'',items:[
+    {k:'meet',t:'Four school visits with Soteria (two in person, two virtual); three with Tanya',n:'Take the Guided questions set for the school, and record commitments on the school page afterward.',h:'#guide'},
+    {k:'meet',t:'Soteria as mentor: what support looks like, meeting school leaders and teachers, visits',n:'The arc of a visit on Guided questions is a starting frame for that conversation.',h:'#guide'},
+    {k:'office',t:'Identify areas of support with CTE AID',n:'Not covered in this playbook.'},
+    {k:'pb',t:'Identify all documents necessary for NYSED CTE program approval',n:'Application checklist and What an approved program needs.',h:'#application'},
+    {k:'meet',t:'Meet Nindja Castro and Brandon Brown (advising); Ramy and Evelyn (SVA program)',n:'College and career advising page for the shared measures.',h:'#advising'}]},
+  {t:'By day 90 (April 5, 2027)',d:'',items:[
+    {k:'office',t:'Participate in Office Hours, PD, the School Leaders Meeting and the Community of Practice',n:'PAQ calendar.'},
+    {k:'pb',t:'Shadow Soteria in the STARS Program Manager: approving course sequences and confirming enrollment',n:'Read the STARS Program Manager section first so you know what a sequence must match (the NYSED approval) and what a denial means.',h:'#systems'},
+    {k:'office',t:'Participate in the CTE AID convening',n:'Not covered in this playbook.'}]}
+];
+const PLAN_WHO=[
+  ['Omari Gay','Supervisor. Intro meeting, KIMs review, school visit planning, introduction to the Bronx and Staten Island portfolio.'],
+  ['Tanya Navas','Staten Island schools and programs; Career Pathways Portal updates and use.'],
+  ['Kendell Samlal','Bronx schools and programs; Self Study checklist; external review and application process for initial approvals and reapprovals.'],
+  ['Soteria','Program and Pathways Coach; mentor for school visits; CTE AID.'],
+  ['Larry Williams','Program and Pathways Coach; this playbook.'],
+  ['Stephany Douglin','Program Specialist; Communications Plan.'],
+  ['Chrisann Lucchetto','Policy and accountability; Perkins, CLNA, funding and audit questions.'],
+  ['Nindja Castro and Brandon Brown','Career and College Advising.'],
+  ['Sharon, Ramy and Evelyn','School Engagement; Ramy and Evelyn for the SVA program.']
 ];
 
 (function(){
@@ -2305,7 +2367,11 @@ document.addEventListener('click',e=>{const m=e.target.closest('[data-com]');if(
 /* ---------- start here ---------- */
 function obRender(){
   PS.onb=PS.onb||{};let n=0,t=0;
-  $('#ob-out').innerHTML=ONBOARD.map((g,gi)=>`<div class="panel"><h3 style="margin-top:0">${esc(g.t)}</h3><ul class="clean gql">${g.items.map((it,i)=>{const key=gi+'-'+i;const on=!!PS.onb[key];t++;if(on)n++;return `<li class="gq${on?' done':''}"><label><input type="checkbox" data-ob="${key}" ${on?'checked':''}> <span><a href="${it[1]}">${esc(it[0])}</a><br><span class="small">${esc(it[2])}</span></span></label></li>`;}).join('')}</ul></div>`).join('');
+  const li=(key,html)=>{const on=!!PS.onb[key];t++;if(on)n++;return `<li class="gq${on?' done':''}"><label><input type="checkbox" data-ob="${key}" ${on?'checked':''}> <span>${html}</span></label></li>`;};
+  $('#ob-out').innerHTML=ONBOARD.map((g,gi)=>`<div class="panel"><h3 style="margin-top:0">${esc(g.t)}</h3><ul class="clean gql">${g.items.map((it,i)=>li('r'+gi+'-'+i,`<a href="${it[1]}">${esc(it[0])}</a><br><span class="small">${esc(it[2])}</span>`)).join('')}</ul></div>`).join('');
+  const pill=k=>k==='pb'?'<span class="pill go">playbook</span>':k==='office'?'<span class="pill amber">Office</span>':'<span class="pill" style="background:#C9D6EE">meeting</span>';
+  $('#ob-plan').innerHTML=PLAN90.map((g,gi)=>`<div class="panel"><h3 style="margin-top:0">${esc(g.t)}</h3>${g.d?`<p class="small">${esc(g.d)}</p>`:''}<ul class="clean gql">${g.items.map((it,i)=>li('p'+gi+'-'+i,`${pill(it.k)} ${it.h?`<a href="${it.h}">${esc(it.t)}</a>`:esc(it.t)}<br><span class="small">${esc(it.n)}</span>`)).join('')}</ul></div>`).join('');
+  $('#ob-who').innerHTML='<tr><th>Who</th><th>For</th></tr>'+PLAN_WHO.map(([w,f])=>`<tr><td><strong>${esc(w)}</strong></td><td>${esc(f)}</td></tr>`).join('');
   $('#ob-prog').textContent=`${n} of ${t} steps`;
 }
 document.addEventListener('change',e=>{if(e.target.dataset.ob!==undefined){PS.onb=PS.onb||{};if(e.target.checked)PS.onb[e.target.dataset.ob]=1;else delete PS.onb[e.target.dataset.ob];saveP();e.target.closest('li').classList.toggle('done',e.target.checked);obRender();}});
